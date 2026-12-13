@@ -1,0 +1,41 @@
+startup_id,startup_name,sector,stage,location,region,ask_usd,ask_amount_raw,description,data_source
+S001,Bharatstack,Healthtech,Series A,Hyderabad,India,10000000.0,10M,AI triage chatbot that guides patients in rural clinics,SYNTHETIC
+S002,Medilabs,SaaS,Pre-Seed,Dubai,MENA,149397.5903614458,124 lakh INR,Security compliance automation for software startups,SYNTHETIC
+S003,Lumohub,Edtech,Pre-Seed,Unknown,Unknown,250000.0,0.25M,Language learning app using speech recognition,SYNTHETIC
+S004,Bharatgrid,Agritech,Series B,Hyderabad,India,25000000.0,25000K USD,Satellite-based crop advisory for smallholder farmers,SYNTHETIC
+S005,Bharatlabs,Healthtech,Series A,San Francisco,US,6000000.0,$6000k,Low-cost point-of-care diagnostics for primary health centres,SYNTHETIC
+S006,Zetahub,Fintech,Pre-Seed,San Francisco,US,150000.0,"$150,000",Cross-border payments platform for freelancers,SYNTHETIC
+S007,Swiftstack,Ecommerce,Pre-Seed,Singapore,SEA,150000.0,0.15M,,SYNTHETIC
+S008,Bharathub,SaaS,Pre-Seed,Dubai,MENA,250000.0,$250k,Developer observability platform for microservices,SYNTHETIC
+S009,Pixelstack,Agritech,Series B,London,Europe,15000000.0,12450 lakh INR,Credit and input financing for farmer cooperatives,SYNTHETIC
+S010,QuantaAI,Fintech,Series B,Bengaluru,India,15000000.0,Rs 124.50 cr,Automated invoice financing for small exporters,SYNTHETIC
+S011,Lumostack,Climate,Series B,Bengaluru,India,25000000.0,20750 lakh INR,,SYNTHETIC
+S012,Kisangrid,Agritech,Series A,Jakarta,SEA,10000000.0,"$10,000,000",Cold-chain logistics for perishable produce,SYNTHETIC
+S013,PixelAI,DeepTech,Pre-Seed,Bengaluru,India,400000.0,$400k,Edge AI chips for low-power IoT sensors,SYNTHETIC
+S014,Greenify,Edtech,Pre-Seed,Singapore,SEA,250000.0,$250k,Adaptive learning platform for K-12 mathematics,SYNTHETIC
+S015,Eduly,Agritech,Unknown,Jakarta,SEA,400000.0,400K USD,Soil sensors and irrigation analytics for farms,SYNTHETIC
+S016,Vedapay,Edtech,Seed,Delhi,India,,TBD,AI tutor for competitive exam preparation,SYNTHETIC
+S017,Vedaly,SaaS,Seed,Delhi,India,2000000.0,2000K USD,Subscription billing and revenue analytics for B2B companies,SYNTHETIC
+S018,Lumoly,Edtech,Pre-Seed,Delhi,India,,n/a,Vocational skilling marketplace with job placement,SYNTHETIC
+S019,Quantagrid,Climate,Seed,Delhi,India,800000.0,0.8M,Rooftop solar financing for small businesses,SYNTHETIC
+S020,KisanAI,Ecommerce,Series A,Hyderabad,India,4000000.0,4000K USD,Quick-commerce enablement for neighbourhood grocery stores,SYNTHETIC
+S021,VedaAI,Agritech,Series A,Bengaluru,India,6000000.0,6000K USD,B2B marketplace linking farmers directly to retailers,SYNTHETIC
+S022,Finhub,DeepTech,Pre-Seed,Bengaluru,India,250000.0,0.25M,Drone-based infrastructure inspection service,SYNTHETIC
+S023,Novagrid,Climate,Series B,Dubai,MENA,15000000.0,15M,Waste-to-energy systems for industrial parks,SYNTHETIC
+S024,Kisanstack,Climate,Series B,Singapore,SEA,15000000.0,$15000k,Energy efficiency monitoring for commercial buildings,SYNTHETIC
+S025,NovaAI,SaaS,Seed,Unknown,Unknown,2000000.0,$2000k,Workflow automation software for mid-size HR teams,SYNTHETIC
+S026,Finly,Fintech,Pre-Seed,Singapore,SEA,150000.0,150K USD,Digital wallet and savings app for unbanked rural households,SYNTHETIC
+S027,Eduify,DeepTech,Seed,Singapore,SEA,,,Photonic sensors for industrial process monitoring,SYNTHETIC
+S028,Orbitly,Healthtech,Seed,Berlin,Europe,1200000.0,1.2M,Telemedicine marketplace connecting patients with specialists,SYNTHETIC
+S029,Zetaly,Edtech,Series A,Mumbai,India,6000000.0,Rs 49.80 cr,Teacher productivity tools for grading and lesson planning,SYNTHETIC
+S030,Kisanify,Fintech,Seed,Bengaluru,India,800000.0,800K USD,Credit scoring using alternative data for gig workers,SYNTHETIC
+S031,Swiftly,Unknown,Series A,London,Europe,6000000.0,4980 lakh INR,Social commerce platform for tier-2 city shoppers,SYNTHETIC
+S032,Bharatpay,SaaS,Series A,Singapore,SEA,10000000.0,$10000k,Customer support copilot for e-commerce brands,SYNTHETIC
+S033,Vedaify,Climate,Series A,Mumbai,India,6000000.0,6M,Carbon accounting software for manufacturers,SYNTHETIC
+S034,Greengrid,Ecommerce,Pre-Seed,Mumbai,India,250000.0,250K USD,Cross-border marketplace for handmade products,SYNTHETIC
+S035,Edulabs,Fintech,Series A,Bengaluru,India,4000000.0,4M,UPI-based working capital lending app for small merchants,SYNTHETIC
+S036,Greenlabs,Ecommerce,Pre-Seed,Dubai,MENA,400000.0,$400k,Direct-to-consumer skincare brand with subscription model,SYNTHETIC
+S037,Pixellabs,DeepTech,Pre-Seed,London,Europe,250000.0,"$250,000",Computer vision system for factory quality inspection,SYNTHETIC
+S038,Medihub,Healthtech,Pre-Seed,Bengaluru,India,250000.0,$250k,Hospital scheduling and records software for small clinics,SYNTHETIC
+S039,Pixelhub,Healthtech,Pre-Seed,Bengaluru,India,149397.5903614458,124 lakh INR,Remote patient monitoring wearables for diabetics,SYNTHETIC
+S040,OrbitAI,DeepTech,Series B,New York,US,25000000.0,25000K USD,Robotic arms for small-scale warehouse automation,SYNTHETIC

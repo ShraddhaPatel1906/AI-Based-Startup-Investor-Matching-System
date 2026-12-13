@@ -1,0 +1,44 @@
+startup_name,sector,stage,location,ask_amount,description,data_source
+Bharatstack, Health ,SERIES A,hyderabad,10M,AI triage chatbot that guides patients in rural clinics,SYNTHETIC
+Medilabs,B2B SaaS,preseed,Dubai,124 lakh INR,Security compliance automation for software startups,SYNTHETIC
+Lumohub,Ed-tech,Pre Seed,,0.25M,Language learning app using speech recognition,SYNTHETIC
+Bharatgrid,Agtech,Series B,Hyderabad,25000K USD,Satellite-based crop advisory for smallholder farmers,SYNTHETIC
+Bharatlabs,HealthTech,Series A,SF,$6000k,Low-cost point-of-care diagnostics for primary health centres,SYNTHETIC
+Zetahub,Financial Services,PRE-SEED,"san francisco, CA","$150,000",Cross-border payments platform for freelancers,SYNTHETIC
+Swiftstack,Retail,Pre Seed,Singapore,0.15M,   ,SYNTHETIC
+Bharathub,B2B SaaS,Pre-Seed,dubai,$250k,Developer observability platform for microservices,SYNTHETIC
+Pixelstack,agritech,series b,London,12450 lakh INR,Credit and input financing for farmer cooperatives,SYNTHETIC
+QuantaAI, Fintech ,Series B,Bangalore,Rs 124.50 cr,Automated invoice financing for small exporters,SYNTHETIC
+Lumostack,CLIMATE,Series-B,Bangalore,20750 lakh INR,,SYNTHETIC
+Kisangrid,Agri-tech,Series-A,jakarta,"$10,000,000",Cold-chain logistics for perishable produce,SYNTHETIC
+PixelAI,DeepTech,Pre Seed,Bangalore,$400k,Edge AI chips for low-power IoT sensors,SYNTHETIC
+Greenify,EdTech,Pre-Seed,Singapore,$250k,Adaptive learning platform for K-12 mathematics,SYNTHETIC
+Eduly,AgriTech,unknown,Jakarta,400K USD,Soil sensors and irrigation analytics for farms,SYNTHETIC
+Vedapay,Ed-tech, Seed,Delhi,TBD,AI tutor for competitive exam preparation,SYNTHETIC
+Vedaly,Software,Seed,NCR,2000K USD,Subscription billing and revenue analytics for B2B companies,SYNTHETIC
+Lumoly,edtech,Pre-Seed,Delhi,n/a,Vocational skilling marketplace with job placement,SYNTHETIC
+Quantagrid,ClimateTech, Seed,Delhi,0.8M,Rooftop solar financing for small businesses,SYNTHETIC
+KisanAI,Ecommerce,SERIES A,Hyderabad,4000K USD,Quick-commerce enablement for neighbourhood grocery stores,SYNTHETIC
+VedaAI,Agri-tech,A round,Bangalore,6000K USD,B2B marketplace linking farmers directly to retailers,SYNTHETIC
+Finhub,Deep-tech,PRE-SEED,bangalore ,0.25M,Drone-based infrastructure inspection service,SYNTHETIC
+Novagrid,CLIMATE,Series-B,Dubai,15M,Waste-to-energy systems for industrial parks,SYNTHETIC
+Kisanstack,CLIMATE,Series B,singapore,$15000k,Energy efficiency monitoring for commercial buildings,SYNTHETIC
+NovaAI,B2B SaaS,seed,,$2000k,Workflow automation software for mid-size HR teams,SYNTHETIC
+Finly,Financial Services,pre seed,singapore,150K USD,Digital wallet and savings app for unbanked rural households,SYNTHETIC
+Eduify,DeepTech,Seed,singapore,,Photonic sensors for industrial process monitoring,SYNTHETIC
+Orbitly,healthtech,SEED ,Berlin,1.2M,Telemedicine marketplace connecting patients with specialists,SYNTHETIC
+Zetaly,edtech,Series A,Mumbai,Rs 49.80 cr,Teacher productivity tools for grading and lesson planning,SYNTHETIC
+Kisanify,Fin-tech,seed,BLR,800K USD,Credit scoring using alternative data for gig workers,SYNTHETIC
+Swiftly,,Series-A,London,4980 lakh INR,Social commerce platform for tier-2 city shoppers,SYNTHETIC
+Bharatpay,B2B SaaS,Series A,singapore,$10000k,Customer support copilot for e-commerce brands,SYNTHETIC
+Vedaify,Climate,SERIES A,Mumbai,6M,Carbon accounting software for manufacturers,SYNTHETIC
+Greengrid,ecommerce,Pre Seed,Bombay,250K USD,Cross-border marketplace for handmade products,SYNTHETIC
+Edulabs, Fintech ,Series-A,Bengaluru,4M,UPI-based working capital lending app for small merchants,SYNTHETIC
+Greenlabs,E-commerce,preseed,dubai,$400k,Direct-to-consumer skincare brand with subscription model,SYNTHETIC
+Pixellabs,Deep Tech,Pre Seed,London,"$250,000",Computer vision system for factory quality inspection,SYNTHETIC
+Medihub,HealthTech,PRE-SEED,Bengaluru,$250k,Hospital scheduling and records software for small clinics,SYNTHETIC
+Pixelhub,Healthcare,preseed,Bangalore,124 lakh INR,Remote patient monitoring wearables for diabetics,SYNTHETIC
+OrbitAI,Deep-tech,Series B,New York,25000K USD,Robotic arms for small-scale warehouse automation,SYNTHETIC
+  PIXELSTACK ,agritech,series b,London,12450 lakh INR,Credit and input financing for farmer cooperatives,SYNTHETIC
+  GREENLABS ,E-commerce,preseed,dubai,$400k,Direct-to-consumer skincare brand with subscription model,SYNTHETIC
+  PIXELHUB ,Healthcare,preseed,Bangalore,124 lakh INR,Remote patient monitoring wearables for diabetics,SYNTHETIC

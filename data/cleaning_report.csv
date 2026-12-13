@@ -1,0 +1,30 @@
+dataset,check,column,before,after,note
+startups,rows_without_name_removed,startup_name,0,0,rows cannot be identified
+startups,duplicate_rows_removed,startup_name,43,40,same name after case/space normalisation
+startups,distinct_labels_standardized,sector,26,8,distinct spellings -> canonical labels; 33 cells rewritten
+startups,distinct_labels_standardized,stage,15,4,distinct spellings -> canonical labels; 25 cells rewritten
+startups,distinct_labels_standardized,location,21,11,distinct spellings -> canonical labels; 19 cells rewritten
+startups,amounts_parsed_to_usd,ask_usd,37,37,"before = non-empty raw texts, after = numeric USD values ($/k/M/Rs/lakh/crore handled, 1 USD = 83 INR)"
+startups,ids_added,startup_id,0,40,unique IDs S001...
+startups,missing_values,startup_name,0,0,"after = blank + placeholders (e.g. TBD, n/a) + unparseable; values are NOT imputed"
+startups,missing_values,sector,1,1,"after = blank + placeholders (e.g. TBD, n/a) + unparseable; values are NOT imputed"
+startups,missing_values,stage,0,1,"after = blank + placeholders (e.g. TBD, n/a) + unparseable; values are NOT imputed"
+startups,placeholders_converted_to_missing,stage,1,0,"text such as 'TBD', 'n/a', 'unknown' treated as missing"
+startups,missing_values,location,2,2,"after = blank + placeholders (e.g. TBD, n/a) + unparseable; values are NOT imputed"
+startups,missing_values,ask_amount,1,3,"after = blank + placeholders (e.g. TBD, n/a) + unparseable; values are NOT imputed"
+startups,placeholders_converted_to_missing,ask_amount,2,0,"text such as 'TBD', 'n/a', 'unknown' treated as missing"
+startups,missing_values,description,2,2,"after = blank + placeholders (e.g. TBD, n/a) + unparseable; values are NOT imputed"
+investors,rows_without_name_removed,investor_name,0,0,rows cannot be identified
+investors,duplicate_rows_removed,investor_name,25,24,same name after case/space normalisation
+investors,distinct_labels_standardized,sector_focus,23,9,distinct raw cell texts -> distinct canonical labels; 19 cells rewritten
+investors,distinct_labels_standardized,stage,20,4,distinct raw cell texts -> distinct canonical labels; 19 cells rewritten
+investors,distinct_labels_standardized,geography,17,6,distinct raw cell texts -> distinct canonical labels; 17 cells rewritten
+investors,amounts_parsed_to_usd,check_size,22,22,"before = non-empty raw ranges, after = ranges split into numeric min/max USD"
+investors,ids_added,investor_id,0,24,unique IDs I001...
+investors,missing_values,investor_name,0,0,after = blank + placeholders (e.g. undisclosed) + unparseable; values are NOT imputed
+investors,missing_values,sector_focus,0,0,after = blank + placeholders (e.g. undisclosed) + unparseable; values are NOT imputed
+investors,missing_values,stage,0,0,after = blank + placeholders (e.g. undisclosed) + unparseable; values are NOT imputed
+investors,missing_values,check_size,1,2,after = blank + placeholders (e.g. undisclosed) + unparseable; values are NOT imputed
+investors,placeholders_converted_to_missing,check_size,1,0,"text such as 'undisclosed', 'unknown' treated as missing"
+investors,missing_values,geography,1,1,after = blank + placeholders (e.g. undisclosed) + unparseable; values are NOT imputed
+investors,missing_values,thesis,1,1,after = blank + placeholders (e.g. undisclosed) + unparseable; values are NOT imputed

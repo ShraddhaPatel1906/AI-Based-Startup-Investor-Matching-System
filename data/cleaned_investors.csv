@@ -1,0 +1,25 @@
+investor_id,investor_name,sector_focus,stage,check_min_usd,check_max_usd,geography,thesis,data_source
+I001,Lotus Angels Collective,Fintech; SaaS,Pre-Seed,,,India,"Angel syndicate backing first-time founders building payments, lending and software tools for Indian small businesses.",SYNTHETIC
+I002,Mekong Ventures,Fintech; Ecommerce,Seed,500000.0,2000000.0,SEA,"Invests in digital payments and commerce enablers serving underbanked consumers in Indonesia, Vietnam and the Philippines.",SYNTHETIC
+I003,Harvest Bridge Capital,Agritech; Climate,Seed; Series A,1000000.0,4000000.0,India; SEA,"Backs supply chain, advisory and financing technology that raises smallholder farmer incomes and cuts post-harvest loss.",SYNTHETIC
+I004,Sehat Health Fund,Healthtech,Pre-Seed; Seed,100000.0,750000.0,India,"Early-stage fund for affordable diagnostics, telemedicine and clinical workflow tools that improve primary care access.",SYNTHETIC
+I005,Granite Peak Partners,SaaS,Series A,5000000.0,15000000.0,US,"Leads Series A rounds in B2B software with strong net revenue retention, especially developer and security tools.",SYNTHETIC
+I006,Rhine Climate Capital,Climate; DeepTech,Seed; Series A,2000000.0,8000000.0,Europe,"Invests in decarbonisation hardware and software, from industrial energy efficiency to carbon measurement.",SYNTHETIC
+I007,Scholar Seed Fund,Edtech,Pre-Seed; Seed,150000.0,1000000.0,Unknown,Supports learning platforms and skilling products that measurably improve student outcomes and employability.,SYNTHETIC
+I008,Atlas Generalist Fund,Generalist,Seed,250000.0,1500000.0,Global,Sector-agnostic seed investor looking for exceptional founders with fast early traction and capital-efficient growth.,SYNTHETIC
+I009,Bay Area Builders,DeepTech; SaaS,Pre-Seed; Seed,500000.0,3000000.0,US,"Backs technical founders working on machine learning infrastructure, robotics and computer vision applications.",SYNTHETIC
+I010,Kisan Capital,Agritech,Pre-Seed; Seed,100000.0,600000.0,India,"Rural-focused fund investing in farm input marketplaces, crop advisory and agri-fintech tools for farmers.",SYNTHETIC
+I011,Emerald Growth Partners,Ecommerce,Series A; Series B,5000000.0,20000000.0,India; SEA,Growth investor in consumer brands and retail technology with proven unit economics and repeat purchase behaviour.,SYNTHETIC
+I012,Gulf Frontier Ventures,Fintech; Healthtech,Seed; Series A,1000000.0,5000000.0,MENA,Backs regulated fintech and digital health companies expanding across the Gulf region.,SYNTHETIC
+I013,Thames Impact Fund,Healthtech; Edtech,Seed,300000.0,1500000.0,Europe,Impact-first investor in health and education technology with clear measurable social outcomes.,SYNTHETIC
+I014,Orbit Deep Tech Labs,DeepTech,Pre-Seed; Seed,300000.0,2000000.0,Global,"University spin-out specialist backing sensors, edge computing, photonics and drone technology.",SYNTHETIC
+I015,Digital Rupee Ventures,Fintech,Seed; Series A,1000000.0,6000000.0,India,"Invests in credit, UPI infrastructure and wealth products for India's next 200 million digital users.",SYNTHETIC
+I016,Cobalt Climate Seed,Climate,Pre-Seed; Seed,200000.0,1000000.0,India; SEA,,SYNTHETIC
+I017,Liberty SaaS Fund,SaaS,Seed,750000.0,3000000.0,US; Europe,Backs vertical and horizontal SaaS startups with product-led growth and early recurring revenue.,SYNTHETIC
+I018,Nusantara Digital Fund,SaaS; Ecommerce,Pre-Seed; Seed,100000.0,800000.0,SEA,"Supports Southeast Asian founders building commerce tools, logistics software and merchant services.",SYNTHETIC
+I019,Pulse Health Growth,Healthtech,Series A; Series B,6000000.0,25000000.0,US; Europe,"Late-stage healthtech investor focused on remote monitoring, digital therapeutics and care delivery platforms.",SYNTHETIC
+I020,Founders Wing Angels,Generalist,Pre-Seed,25000.0,150000.0,India,Angel network writing small first cheques into India-based ideas from any sector.,SYNTHETIC
+I021,Summit Industrial AI,DeepTech; SaaS,Series A,4000000.0,12000000.0,Global,"Industrial AI investor backing inspection, predictive maintenance and automation software for factories.",SYNTHETIC
+I022,Vidya Ventures,Edtech; SaaS,Seed; Series A,1000000.0,4000000.0,India,Backs K-12 and exam-preparation platforms and learning software with strong student engagement.,SYNTHETIC
+I023,Blue Delta Commerce,Ecommerce; Fintech,Seed,500000.0,2500000.0,India; MENA,"Invests in social commerce, direct-to-consumer brands and buy-now-pay-later enablers for tier-2 and tier-3 shoppers.",SYNTHETIC
+I024,Terra Nova Climate Growth,Climate; Agritech,Series A; Series B,,,Global,Growth capital for climate solutions and sustainable food systems with proven commercial deployments.,SYNTHETIC
