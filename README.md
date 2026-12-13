@@ -3,7 +3,7 @@
 A small, explainable Python pipeline that recommends the **top 3 investors for every startup**.
 It generates **synthetic** startup/investor data (with deliberate mess), cleans it with Pandas,
 measures semantic similarity with **Sentence Transformers**, combines it with rule-based
-compatibility scores, and explains every recommendation in plain English.
+compatibility scores, and explains every recommendation.
 
 > **All data in this project is synthetic (fictional).** No real startup or investor is represented.
 > Every generated row carries `data_source = SYNTHETIC`.
